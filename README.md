@@ -1,4 +1,4 @@
-🌍 CodeAlpha Language Translator
+ CodeAlpha Language Translator
 
 A simple and interactive Language Translator Web Application developed using Python and Streamlit as part of my CodeAlpha internship project.
 
